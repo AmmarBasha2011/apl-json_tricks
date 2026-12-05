@@ -1,0 +1,20 @@
+{
+  "name": "json_tricks",
+  "package": "json-tricks",
+  "version": "1.0.0",
+  "title": "مكتبة json_tricks — مكتبة json_tricks للغة APL للغة APL",
+  "description": "مكتبة json_tricks للغة APL. كلمات عربية للغة APL تلف حزمة json_tricks.",
+  "entry": "json_tricks_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "json-tricks"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "json_tricks"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-json_tricks"
+}
